@@ -19,7 +19,7 @@ jobs:
       - name: "Checkout repository"
         uses: actions/checkout@v7
 
-      - uses: haskell/actions/setup@v2
+      - uses: haskell-actions/setup@v2
         id: install-haskell
         with:
           stack-no-global: true
